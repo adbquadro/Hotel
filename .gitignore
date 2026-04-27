@@ -1,0 +1,12 @@
+# Файлы для игнорирования
+uploads/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Конфиги с паролями (если есть)
+config.php
+
+# Папка Git
+.git/
